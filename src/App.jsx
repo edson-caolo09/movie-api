@@ -53,8 +53,7 @@ const App = () => {
         <Route path="/search/:query" element={<Search />}></Route>
         <Route path="/Categorie/:genero" element={<Categorie />}></Route>
         <Route path="/Detail/:id" element={<Detail />}></Route>
-
-        <Route path="*" element={<PageNotFound />} />
+        <Route path="*" element={<PageNotFound />}></Route>
       </Routes>
       <footer>
         <div></div>
