@@ -20,8 +20,9 @@ const Detail = () => {
     }
     getDetails();
   }, [id]);
-
+  
   if (!details) return <PageNotFound />;
+
   return (
     <>
       <div className="detail interface">
