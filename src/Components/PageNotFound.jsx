@@ -1,10 +1,10 @@
 import React from 'react'
 
-const PageNotFound = ({name}) => {
+const PageNotFound = () => {
   return (
     <div className='page-not-found'>
-      <h1>404 :(</h1>
-      <p>Opss... Não encontramos os Dados de {name}</p>
+      <div className="ring"></div>
+      <span>loading...</span>
     </div>
   )
 }
