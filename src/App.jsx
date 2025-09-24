@@ -5,6 +5,7 @@ import Detail from "./Pages/Detail";
 import Categorie from "./Pages/Categorie";
 import { Routes, Route } from "react-router-dom";
 import Cabecalho from "./Components/Cabecalho";
+import PageNotFound from "./Components/PageNotFound";
 const App = () => {
   useEffect(() => {
     localStorage.setItem(
@@ -52,6 +53,8 @@ const App = () => {
         <Route path="/search/:query" element={<Search />}></Route>
         <Route path="/Categorie/:genero" element={<Categorie />}></Route>
         <Route path="/Detail/:id" element={<Detail />}></Route>
+
+        <Route path="*" element={<PageNotFound />} />
       </Routes>
       <footer>
         <div></div>

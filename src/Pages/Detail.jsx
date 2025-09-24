@@ -14,14 +14,14 @@ const Detail = () => {
       if (response.status === 200) {
         const json = await response.json();
         setDetails(json);
-      }else{
-        setDetails(null)
+      } else {
+        setDetails(null);
       }
     }
     getDetails();
   }, [id]);
 
-  if (!details) return <PageNotFound name={id}/>;
+  if (!details) return <PageNotFound />;
   return (
     <>
       <div className="detail interface">
@@ -33,7 +33,10 @@ const Detail = () => {
         ></div>
         <div className="property">
           <h1>{details.title}</h1>
-          <p>Data de Lançamento: {details.release_date ? details.release_date : 'N/A'}</p>
+          <p>
+            Data de Lançamento:{" "}
+            {details.release_date ? details.release_date : "N/A"}
+          </p>
           <p className="descricao">{details.overview}</p>
           <div className="generos">
             <h2>Generos</h2>
@@ -51,7 +54,6 @@ const Detail = () => {
       </div>
     </>
   );
-  
 };
 
 export default Detail;

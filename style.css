@@ -8,7 +8,7 @@
   font-family: "Times New Roman", Times, serif;
   outline: none;
   color: #fff;
-  transition: .4s;
+  transition: 0.4s;
 }
 body {
   height: 100vh;
@@ -16,7 +16,7 @@ body {
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-  background-image: linear-gradient(#8360c375, #2ebf9185);
+  background-image: linear-gradient(#0d324d, #7f5a83);
 }
 .interface {
   margin: 0 auto;
@@ -193,7 +193,6 @@ body {
   text-align: center;
   width: 100%;
   height: 100%;
-  background-color: #000000b4;
 }
 .page-not-found .ring {
   position: absolute;
@@ -214,9 +213,9 @@ body {
   100% {
     transform: rotate(360deg);
     box-shadow: 1px 5px 20px #0456c8;
-  };
+  }
 }
-.page-not-found .ring::before{
+.page-not-found .ring::before {
   position: absolute;
   content: "";
   left: 0;
@@ -226,8 +225,8 @@ body {
   height: 100%;
   box-shadow: 0 0 5px #fff;
 }
-.page-not-found span{
-  color: #ccc;
+.page-not-found span {
+  color: #fff;
   font-size: 1.3rem;
   letter-spacing: 1px;
   line-height: 200px;
@@ -235,7 +234,7 @@ body {
   text-transform: uppercase;
 }
 @keyframes text {
-  50%{
+  50% {
     color: transparent;
   }
 }
@@ -286,7 +285,7 @@ body {
   flex-wrap: wrap;
 }
 .detail .property .generos div button {
-  flex: .1 1 200px;
+  flex: 0.1 1 200px;
 }
 .detail .property .generos div button {
   background-color: transparent;
@@ -327,27 +326,27 @@ footer p {
   font-size: 1.3rem;
 }
 
-@media screen and (max-width:575px){
-  *{
+@media screen and (max-width: 575px) {
+  * {
     font-size: 12px;
   }
-  .topo h1{
+  .topo h1 {
     margin-bottom: 5px;
   }
-  .topo .search{
+  .topo .search {
     width: 100%;
   }
-  .topo .search .form{
+  .topo .search .form {
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
   }
-  .topo .search .form input{
+  .topo .search .form input {
     display: inline-block;
     width: 90%;
   }
-  .container-card .card{
+  .container-card .card {
     margin: 0 auto;
     flex-grow: 1;
   }
